@@ -4,19 +4,19 @@
 .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both} @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .sw{animation:sw 8s cubic-bezier(.6,0,.4,1) infinite} @keyframes sw{0%{transform:translateX(0)}25%{transform:translateX(250px)}50%{transform:translateX(500px)}75%{transform:translateX(750px)}100%{transform:translateX(0)}}
 </style>
-<rect x=".5" y=".5" width="999" height="129" rx="12" fill="#151513" stroke="#2a2926"/>
-<rect class="sw" x="0" y="0" width="250" height="2" fill="#ff5b1f"/>
+<rect x=".5" y=".5" width="999" height="129" rx="12" fill="#0b1124" stroke="#1c2540"/>
+<rect class="sw" x="0" y="0" width="250" height="2" fill="#4f8cff"/>
 <g class="in" style="animation-delay:0.0s">
-<text x="24" y="44" class="m" font-size="11" fill="#ff5b1f">01</text>
-<text x="24" y="80" class="s" font-size="28" fill="#f3eee6">Websites</text>
-<text x="24" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8a857c">NEXT.JS · REACT</text></g><line x1="250" y1="22" x2="250" y2="108" stroke="#2a2926"/><g class="in" style="animation-delay:0.15s">
-<text x="274" y="44" class="m" font-size="11" fill="#ff5b1f">02</text>
-<text x="274" y="80" class="s" font-size="28" fill="#f3eee6">Mobile apps</text>
-<text x="274" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8a857c">iOS · ANDROID</text></g><line x1="500" y1="22" x2="500" y2="108" stroke="#2a2926"/><g class="in" style="animation-delay:0.3s">
-<text x="524" y="44" class="m" font-size="11" fill="#ff5b1f">03</text>
-<text x="524" y="80" class="s" font-size="28" fill="#f3eee6">AI for business</text>
-<text x="524" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8a857c">CHATBOTS · AUTOMATIONS</text></g><line x1="750" y1="22" x2="750" y2="108" stroke="#2a2926"/><g class="in" style="animation-delay:0.44999999999999996s">
-<text x="774" y="44" class="m" font-size="11" fill="#ff5b1f">04</text>
-<text x="774" y="80" class="s" font-size="28" fill="#f3eee6">APIs &amp; backend</text>
-<text x="774" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8a857c">NODE.JS · STRIPE</text></g>
+<text x="24" y="44" class="m" font-size="11" fill="#4f8cff">01</text>
+<text x="24" y="80" class="s" font-size="28" fill="#f5f7ff">Websites</text>
+<text x="24" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8b93b0">NEXT.JS · REACT</text></g><line x1="250" y1="22" x2="250" y2="108" stroke="#1c2540"/><g class="in" style="animation-delay:0.15s">
+<text x="274" y="44" class="m" font-size="11" fill="#4f8cff">02</text>
+<text x="274" y="80" class="s" font-size="28" fill="#f5f7ff">Mobile apps</text>
+<text x="274" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8b93b0">iOS · ANDROID</text></g><line x1="500" y1="22" x2="500" y2="108" stroke="#1c2540"/><g class="in" style="animation-delay:0.3s">
+<text x="524" y="44" class="m" font-size="11" fill="#4f8cff">03</text>
+<text x="524" y="80" class="s" font-size="28" fill="#f5f7ff">AI for business</text>
+<text x="524" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8b93b0">CHATBOTS · AUTOMATIONS</text></g><line x1="750" y1="22" x2="750" y2="108" stroke="#1c2540"/><g class="in" style="animation-delay:0.44999999999999996s">
+<text x="774" y="44" class="m" font-size="11" fill="#4f8cff">04</text>
+<text x="774" y="80" class="s" font-size="28" fill="#f5f7ff">APIs &amp; backend</text>
+<text x="774" y="102" class="m" font-size="10" letter-spacing="1.5" fill="#8b93b0">NODE.JS · STRIPE</text></g>
 </svg>
