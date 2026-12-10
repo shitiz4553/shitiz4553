@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 186" width="480" height="186" role="img" aria-label="Marlowe: Restaurant site that opens with a clay-hand cloth-pull intro animation, then a warm, editorial menu.">
+<style>.c{animation:in .7s ease-out both} @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ic{animation:bob 4.5s ease-in-out infinite} @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sh{animation:sh 5s ease-in-out infinite} @keyframes sh{0%{transform:translateX(-200px)}60%,100%{transform:translateX(700px)}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity=".16"/><stop offset=".6" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect width="480" height="186" rx="14"/></clipPath></defs>
+<g class="c">
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="#0d0f1c" stroke="#2b2f4a"/>
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="url(#g)"/>
+<g clip-path="url(#k)"><rect class="sh" x="0" y="0" width="140" height="186" fill="url(#s)" transform="skewX(-20)"/></g>
+<rect x="0" y="22" width="4" height="30" rx="2" fill="#fbbf24"/>
+<text x="24" y="46" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#eef0fa">Marlowe</text>
+<g class="ic"><rect x="414" y="22" width="44" height="32" rx="5" fill="none" stroke="#fbbf24" stroke-width="2"/><line x1="414" y1="30" x2="458" y2="30" stroke="#fbbf24" stroke-width="2"/><circle cx="419" cy="26" r="1.5" fill="#fbbf24"/><circle cx="424" cy="26" r="1.5" fill="#fbbf24"/><rect x="420" y="36" width="20" height="4" rx="2" fill="#fbbf24" fill-opacity=".7"/><rect x="420" y="44" width="30" height="4" rx="2" fill="#fbbf24" fill-opacity=".4"/></g>
+<text x="24" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a7adc4">Restaurant site that opens with a clay-hand</text><text x="24" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a7adc4">cloth-pull intro animation, then a warm, editorial</text><text x="24" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a7adc4">menu.</text>
+<g transform="translate(24,148)"><rect width="80" height="22" rx="11" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="40.0" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#fbbf24">3D intro</text></g><g transform="translate(112,148)"><rect width="87" height="22" rx="11" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="43.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#fbbf24">Animation</text></g><g transform="translate(207,148)"><rect width="95" height="22" rx="11" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".5"/><text x="47.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#fbbf24">Restaurant</text></g>
+</g></svg>
