@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 186" width="480" height="186" role="img" aria-label="Willow &amp; Oak: Botanical skincare landing page with soft parallax, product reveals and an Apple-style scroll story.">
+<style>.c{animation:in .7s ease-out both} @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ic{animation:bob 4.5s ease-in-out infinite} @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sh{animation:sh 5s ease-in-out infinite} @keyframes sh{0%{transform:translateX(-200px)}60%,100%{transform:translateX(700px)}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86efac" stop-opacity=".16"/><stop offset=".6" stop-color="#86efac" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect width="480" height="186" rx="14"/></clipPath></defs>
+<g class="c">
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="#0d0f1c" stroke="#2b2f4a"/>
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="url(#g)"/>
+<g clip-path="url(#k)"><rect class="sh" x="0" y="0" width="140" height="186" fill="url(#s)" transform="skewX(-20)"/></g>
+<rect x="0" y="22" width="4" height="30" rx="2" fill="#86efac"/>
+<text x="24" y="46" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#eef0fa">Willow &amp; Oak</text>
+<g class="ic"><rect x="414" y="22" width="44" height="32" rx="5" fill="none" stroke="#86efac" stroke-width="2"/><line x1="414" y1="30" x2="458" y2="30" stroke="#86efac" stroke-width="2"/><circle cx="419" cy="26" r="1.5" fill="#86efac"/><circle cx="424" cy="26" r="1.5" fill="#86efac"/><rect x="420" y="36" width="20" height="4" rx="2" fill="#86efac" fill-opacity=".7"/><rect x="420" y="44" width="30" height="4" rx="2" fill="#86efac" fill-opacity=".4"/></g>
+<text x="24" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a7adc4">Botanical skincare landing page with soft parallax,</text><text x="24" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a7adc4">product reveals and an Apple-style scroll story.</text>
+<g transform="translate(24,148)"><rect width="109" height="22" rx="11" fill="#86efac" fill-opacity=".12" stroke="#86efac" stroke-opacity=".5"/><text x="54.5" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#86efac">Landing page</text></g><g transform="translate(141,148)"><rect width="80" height="22" rx="11" fill="#86efac" fill-opacity=".12" stroke="#86efac" stroke-opacity=".5"/><text x="40.0" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#86efac">Parallax</text></g><g transform="translate(229,148)"><rect width="80" height="22" rx="11" fill="#86efac" fill-opacity=".12" stroke="#86efac" stroke-opacity=".5"/><text x="40.0" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#86efac">Skincare</text></g>
+</g></svg>
