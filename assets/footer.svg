@@ -6,10 +6,10 @@
 .dot{animation:b 1.6s steps(1) infinite} @keyframes b{50%{opacity:.2}}
 </style>
 <defs><clipPath id="c"><rect x="0" y="30" width="1000" height="66"/></clipPath>
-<pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#f3eee6" fill-opacity=".07"/></pattern></defs>
-<rect x=".5" y=".5" width="999" height="149" rx="12" fill="#0f0f0e" stroke="#2a2926"/>
+<pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#f5f7ff" fill-opacity=".07"/></pattern></defs>
+<rect x=".5" y=".5" width="999" height="149" rx="12" fill="#070b1a" stroke="#1c2540"/>
 <rect x="1" y="1" width="998" height="148" rx="12" fill="url(#d)"/>
-<g clip-path="url(#c)"><text class="up" x="500" y="82" text-anchor="middle" font-family="ISI,serif" font-style="italic" font-size="44" fill="#f3eee6">Got a project? Let&#x27;s make it ship.</text></g>
-<path class="ul" d="M640 94 C680 100 740 100 770 92" fill="none" stroke="#ff5b1f" stroke-width="2.5" stroke-linecap="round" pathLength="1"/>
-<text x="500" y="126" text-anchor="middle" class="m" font-size="11" letter-spacing="2" fill="#8a857c">YOURGUYRIC@GMAIL.COM  ·  APPWEBLABS.COM  ·  OPEN FOR WORK <tspan class="dot" fill="#ff5b1f">●</tspan></text>
+<g clip-path="url(#c)"><text class="up" x="500" y="82" text-anchor="middle" font-family="ISI,serif" font-style="italic" font-size="44" fill="#f5f7ff">Got a project? Let&#x27;s make it ship.</text></g>
+<path class="ul" d="M640 94 C680 100 740 100 770 92" fill="none" stroke="#4f8cff" stroke-width="2.5" stroke-linecap="round" pathLength="1"/>
+<text x="500" y="126" text-anchor="middle" class="m" font-size="11" letter-spacing="2" fill="#8b93b0">YOURGUYRIC@GMAIL.COM  ·  APPWEBLABS.COM  ·  OPEN FOR WORK <tspan class="dot" fill="#4f8cff">●</tspan></text>
 </svg>

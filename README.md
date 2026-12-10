@@ -4,11 +4,11 @@
 
 <br/>
 
-<a href="https://www.appweblabs.com"><img src="https://img.shields.io/badge/AppWeb_Labs-Website-ff5b1f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppWeb Labs" /></a>
-<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-1f1e1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f1e1c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.fiverr.com/freekydesigner"><img src="https://img.shields.io/badge/Fiverr-Hire-1f1e1c?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<img src="https://komarev.com/ghpvc/?username=shitiz4553&style=for-the-badge&color=1f1e1c&label=Profile+views" alt="Profile views" />
+<a href="https://www.appweblabs.com"><img src="https://img.shields.io/badge/AppWeb_Labs-Website-4f8cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppWeb Labs" /></a>
+<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-0b1124?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1124?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.fiverr.com/freekydesigner"><img src="https://img.shields.io/badge/Fiverr-Hire-0b1124?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+<img src="https://komarev.com/ghpvc/?username=shitiz4553&style=for-the-badge&color=4f8cff&label=Profile+views" alt="Profile views" />
 
 </div>
 
@@ -59,7 +59,7 @@ const ric = {
 ### Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shitiz4553&theme=transparent&hide_border=true&background=151513&ring=FF5B1F&fire=FF5B1F&currStreakLabel=FF5B1F&sideLabels=F3EEE6&currStreakNum=F3EEE6&sideNums=F3EEE6&dates=8A857C" width="80%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=shitiz4553&theme=transparent&hide_border=true&background=0B1124&ring=4F8CFF&fire=4F8CFF&currStreakLabel=4F8CFF&sideLabels=F5F7FF&currStreakNum=F5F7FF&sideNums=F5F7FF&dates=8B93B0" width="80%" alt="GitHub streak" />
 </p>
 
 <picture>
