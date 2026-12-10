@@ -4,15 +4,15 @@
 
 <br/>
 
-<a href="https://www.appweblabs.com"><img src="https://img.shields.io/badge/AppWeb_Labs-Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppWeb Labs" /></a>
-<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.fiverr.com/freekydesigner"><img src="https://img.shields.io/badge/Fiverr-Hire-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<img src="https://komarev.com/ghpvc/?username=shitiz4553&style=for-the-badge&color=f472b6&label=Profile+views" alt="Profile views" />
+<a href="https://www.appweblabs.com"><img src="https://img.shields.io/badge/AppWeb_Labs-Website-ff5b1f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppWeb Labs" /></a>
+<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-1f1e1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f1e1c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.fiverr.com/freekydesigner"><img src="https://img.shields.io/badge/Fiverr-Hire-1f1e1c?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
+<img src="https://komarev.com/ghpvc/?username=shitiz4553&style=for-the-badge&color=1f1e1c&label=Profile+views" alt="Profile views" />
 
 </div>
 
-### ⚡ About me
+### About
 
 ```ts
 const ric = {
@@ -25,11 +25,11 @@ const ric = {
 };
 ```
 
-### 🧪 What I do
+### What I do
 
 <img src="./assets/services.svg" width="100%" alt="Websites, mobile apps, AI for business, APIs and backend" />
 
-### 🛠️ Toolbox
+### Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,tailwind,threejs,html,css&perline=9" alt="Web stack" />
@@ -37,7 +37,7 @@ const ric = {
   <img src="https://skillicons.dev/icons?i=androidstudio,firebase,mongodb,supabase,python,figma,vercel,git,vscode&perline=9" alt="Apps, data & tools" />
 </p>
 
-### 🎬 Featured work
+### Selected work
 
 <table>
   <tr>
@@ -56,10 +56,10 @@ const ric = {
 
 <sub>Every demo is live at <b><a href="https://www.appweblabs.com/demos">appweblabs.com/demos</a></b>. Want one set up for your brand? Just ask.</sub>
 
-### 📈 Activity
+### Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shitiz4553&theme=transparent&hide_border=true&background=0D0F1C&ring=8B5CF6&fire=F472B6&currStreakLabel=22D3EE&sideLabels=EEF0FA&currStreakNum=EEF0FA&sideNums=EEF0FA&dates=A7ADC4" width="80%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=shitiz4553&theme=transparent&hide_border=true&background=151513&ring=FF5B1F&fire=FF5B1F&currStreakLabel=FF5B1F&sideLabels=F3EEE6&currStreakNum=F3EEE6&sideNums=F3EEE6&dates=8A857C" width="80%" alt="GitHub streak" />
 </p>
 
 <picture>
@@ -67,7 +67,7 @@ const ric = {
   <img src="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 
-### 🤝 Need a website or app?
+### Work with me
 
 I build fast, good-looking websites and apps for brands around the world through **[AppWeb Labs](https://www.appweblabs.com)**: tell me about your project and budget, and I'll send a plan.
 **[Email me](mailto:yourguyric@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/ric-gupta-691a88454/)**.
