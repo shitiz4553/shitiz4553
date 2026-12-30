@@ -1,75 +1,42 @@
-<div align="center">
-
-<a href="https://www.appweblabs.com"><img src="./assets/header.svg" width="100%" alt="Ric Gupta, founder of AppWeb Labs. Websites and apps, built to scale." /></a>
-
-<br/>
-
-<a href="https://www.appweblabs.com"><img src="https://img.shields.io/badge/AppWeb_Labs-Website-4f8cff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AppWeb Labs" /></a>
-<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-0b1124?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1124?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.fiverr.com/freekydesigner"><img src="https://img.shields.io/badge/Fiverr-Hire-0b1124?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
-<img src="https://komarev.com/ghpvc/?username=shitiz4553&style=for-the-badge&color=4f8cff&label=Profile+views" alt="Profile views" />
-
-</div>
-
-### About
-
-```ts
-const ric = {
-  role:      "Founder @ AppWeb Labs · full-stack web & app developer",
-  builds:    ["Websites", "iOS & Android apps", "AI chatbots & automations", "APIs"],
-  stack:     ["React", "Next.js", "React Native", "Node.js", "Stripe"],
-  specialty: "Animated, 3D, Apple-style landing pages that make brands look premium",
-  clients:   ["Motion Guidance", "Dafi AI", "Enloq"],
-  openToWork: true,
-};
-```
-
-### What I do
-
-<img src="./assets/services.svg" width="100%" alt="Websites, mobile apps, AI for business, APIs and backend" />
-
-### Toolbox
+<a href="https://www.appweblabs.com"><img src="./assets/header.svg" width="100%" alt="Ric Gupta. I build apps, websites and little monsters. Open to work." /></a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,tailwind,threejs,html,css&perline=9" alt="Web stack" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=androidstudio,firebase,mongodb,supabase,python,figma,vercel,git,vscode&perline=9" alt="Apps, data & tools" />
+  <a href="https://www.appweblabs.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ric-gupta-691a88454/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.fiverr.com/freekydesigner"><b>Fiverr</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@ricappweblabs"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="mailto:yourguyric@gmail.com"><b>Email</b></a>
 </p>
 
-### Selected work
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://www.appweblabs.com/demos/willow-oak/"><img src="./assets/card-willow-oak.svg" width="100%" alt="Willow & Oak" /></a></td>
-    <td width="50%"><a href="https://www.appweblabs.com/demos/marlowe/"><img src="./assets/card-marlowe.svg" width="100%" alt="Marlowe" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://www.appweblabs.com/demos"><img src="./assets/card-vexar.svg" width="100%" alt="VEXAR" /></a></td>
-    <td width="50%"><a href="https://www.appweblabs.com/demos"><img src="./assets/card-eclore.svg" width="100%" alt="Éclore" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/shitiz4553/LifestyleAppUi"><img src="./assets/card-lifestyle.svg" width="100%" alt="Lifestyle App UI" /></a></td>
-    <td width="50%"><a href="https://github.com/shitiz4553/InvestorAppUi"><img src="./assets/card-investor.svg" width="100%" alt="Investor App UI" /></a></td>
-  </tr>
-</table>
-
-<sub>Every demo is live at <b><a href="https://www.appweblabs.com/demos">appweblabs.com/demos</a></b>. Want one set up for your brand? Just ask.</sub>
-
-### Activity
+## Things I've made
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shitiz4553&theme=transparent&hide_border=true&background=0B1124&ring=4F8CFF&fire=4F8CFF&currStreakLabel=4F8CFF&sideLabels=F5F7FF&currStreakNum=F5F7FF&sideNums=F5F7FF&dates=8B93B0" width="80%" alt="GitHub streak" />
+  <a href="https://chuckhole.appweblabs.com"><img src="./assets/chuckhole.webp" width="49%" alt="Chuckhole: drop a file in the hole on your screen, and it falls out on your friend's desktop. Free for Windows." /></a>
+  <a href="https://pardon.appweblabs.com"><img src="./assets/pardon.webp" width="49%" alt="Pardon: a rewind key for your PC, and a soundboard for Discord and games. Free for Windows." /></a>
+  <a href="https://github.com/shitiz4553/chuck-and-holly"><img src="./assets/chuck-and-holly.webp" width="49%" alt="Chuck & Holly: two desktop pets who live on your taskbar and dance to your music. Free and open source." /></a>
+  <a href="https://github.com/shitiz4553/chuckhole-grab"><img src="./assets/chuckhole-grab.webp" width="49%" alt="Chuckhole Grab: saves the video you're watching in your browser, as an MP4 or an MP3. Free and open source." /></a>
+  <a href="https://github.com/shitiz4553/symbiote-dark-mode"><img src="./assets/symbiote.webp" width="49%" alt="Symbiote Dark Mode: five animated ways to switch a website to dark mode. WebGL, no dependencies. Open source." /></a>
+  <a href="https://www.appweblabs.com/demos"><img src="./assets/appweb-labs.webp" width="49%" alt="AppWeb Labs: my studio. I design and build websites and mobile apps for brands." /></a>
+</p>
+
+## What I build with
+
+**Windows apps:** Rust and Tauri, kept small and light.<br>
+**Websites:** React, Next.js, TypeScript, Tailwind, Three.js and WebGL.<br>
+**Mobile apps:** React Native for iOS and Android.<br>
+**Behind the scenes:** Node.js, Python, Supabase, Firebase, MongoDB and Stripe.
+
+## Always making something
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shitiz4553&hide_border=true&border_radius=16&background=FFD9B0&stroke=1F163322&ring=8B5CF6&fire=FF5C9A&currStreakLabel=1F1633&sideLabels=1F1633&currStreakNum=1F1633&sideNums=1F1633&dates=5B5073" width="80%" alt="My GitHub contributions and streak" />
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake.svg" width="100%" alt="A snake eating my contribution graph" />
 </picture>
 
-### Work with me
+## Work with me
 
-I build fast, good-looking websites and apps for brands around the world through **[AppWeb Labs](https://www.appweblabs.com)**: tell me about your project and budget, and I'll send a plan.
-**[Email me](mailto:yourguyric@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/ric-gupta-691a88454/)**.
-
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+I've worked with Motion Guidance, Dafi AI and Enloq, among others. Have a website or an app in mind? Tell me about it and your budget, and I'll send you a plan: **[email me](mailto:yourguyric@gmail.com)** or write on **[LinkedIn](https://www.linkedin.com/in/ric-gupta-691a88454/)**.
