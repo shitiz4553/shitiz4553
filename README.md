@@ -1,4 +1,4 @@
-<a href="https://www.appweblabs.com"><img src="./assets/header.svg" width="100%" alt="Ric Gupta. I build apps, websites and little monsters. Open to work." /></a>
+<a href="https://www.appweblabs.com"><img src="./assets/header.svg" width="100%" alt="Ric Gupta, founder of AppWeb Labs. I build websites and apps: small Windows apps of my own, and websites for brands." /></a>
 
 <p align="center">
   <a href="https://www.appweblabs.com"><b>Website</b></a> &nbsp;·&nbsp;
@@ -8,34 +8,36 @@
   <a href="mailto:yourguyric@gmail.com"><b>Email</b></a>
 </p>
 
-## Things I've made
+## Working on now
 
 <p align="center">
-  <a href="https://chuckhole.appweblabs.com"><img src="./assets/chuckhole.webp" width="49%" alt="Chuckhole: drop a file in the hole on your screen, and it falls out on your friend's desktop. Free for Windows." /></a>
-  <a href="https://pardon.appweblabs.com"><img src="./assets/pardon.webp" width="49%" alt="Pardon: a rewind key for your PC, and a soundboard for Discord and games. Free for Windows." /></a>
-  <a href="https://github.com/shitiz4553/chuck-and-holly"><img src="./assets/chuck-and-holly.webp" width="49%" alt="Chuck & Holly: two desktop pets who live on your taskbar and dance to your music. Free and open source." /></a>
-  <a href="https://github.com/shitiz4553/chuckhole-grab"><img src="./assets/chuckhole-grab.webp" width="49%" alt="Chuckhole Grab: saves the video you're watching in your browser, as an MP4 or an MP3. Free and open source." /></a>
-  <a href="https://github.com/shitiz4553/symbiote-dark-mode"><img src="./assets/symbiote.webp" width="49%" alt="Symbiote Dark Mode: five animated ways to switch a website to dark mode. WebGL, no dependencies. Open source." /></a>
-  <a href="https://www.appweblabs.com/demos"><img src="./assets/appweb-labs.webp" width="49%" alt="AppWeb Labs: my studio. I design and build websites and mobile apps for brands." /></a>
+  <img src="./assets/afterword.webp" width="49%" alt="Afterword, in the works: turns meetings into notes, and screenshots into tasks. Works without the cloud." />
+  <a href="https://tern.appweblabs.com"><img src="./assets/tern.webp" width="49%" alt="Tern, coming soon: Claude, ChatGPT and Google side by side in one window, with what's left of each plan." /></a>
 </p>
+
+## Out now
+
+<p align="center">
+  <a href="https://pardon.appweblabs.com"><img src="./assets/pardon.webp" width="49%" alt="Pardon, free for Windows: hear the last few seconds of any sound again. Also a soundboard for calls and games." /></a>
+  <a href="https://chuckhole.appweblabs.com"><img src="./assets/chuckhole.webp" width="49%" alt="Chuckhole, free for Windows: drop a file on your screen and it lands on your friend's desktop." /></a>
+  <a href="https://github.com/shitiz4553/symbiote-dark-mode"><img src="./assets/symbiote.webp" width="49%" alt="Symbiote Dark Mode, open source: five animated ways to switch a website to dark. WebGL, no dependencies." /></a>
+  <a href="https://www.appweblabs.com/demos"><img src="./assets/appweb-labs.webp" width="49%" alt="AppWeb Labs, my studio: websites and mobile apps for brands, with live demos you can open and try." /></a>
+</p>
+
+**More open source:** [Chuckhole Share](https://github.com/shitiz4553/chuckhole-share) shows a friend your screen, [Chuckhole Grab](https://github.com/shitiz4553/chuckhole-grab) saves the video you're watching, and [Chuck & Holly](https://github.com/shitiz4553/chuck-and-holly) are two pets for your taskbar.
 
 ## What I build with
 
-**Windows apps:** Rust and Tauri, kept small and light.<br>
-**Websites:** React, Next.js, TypeScript, Tailwind, Three.js and WebGL.<br>
-**Mobile apps:** React Native for iOS and Android.<br>
-**Behind the scenes:** Node.js, Python, Supabase, Firebase, MongoDB and Stripe.
-
-## Always making something
+| | |
+|---|---|
+| **Windows apps** | Rust, Tauri |
+| **Websites** | React, Next.js, TypeScript, Tailwind, Three.js, WebGL |
+| **Mobile apps** | React Native, for iOS and Android |
+| **Behind the scenes** | Node.js, Python, Supabase, Firebase, MongoDB, Stripe |
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shitiz4553&hide_border=true&border_radius=16&background=FFD9B0&stroke=1F163322&ring=8B5CF6&fire=FF5C9A&currStreakLabel=1F1633&sideLabels=1F1633&currStreakNum=1F1633&sideNums=1F1633&dates=5B5073" width="80%" alt="My GitHub contributions and streak" />
+  <img src="https://streak-stats.demolab.com?user=shitiz4553&hide_border=true&border_radius=20&background=F7F6F5&stroke=17161B1F&ring=8A63F5&fire=8A63F5&currStreakLabel=17161B&sideLabels=17161B&currStreakNum=17161B&sideNums=17161B&dates=5F5D69" width="80%" alt="My GitHub contributions and streak" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shitiz4553/shitiz4553/output/snake.svg" width="100%" alt="A snake eating my contribution graph" />
-</picture>
 
 ## Work with me
 
